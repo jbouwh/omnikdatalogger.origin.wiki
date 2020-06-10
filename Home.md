@@ -1,7 +1,7 @@
 # Installation
 Choose one of the follwing method's:
 ## [Install using git/download as a daemon (linux)](./Install-using-git-download-as-a-daemon-(linux))
-## Install using HACS (Home Assistant Community Store)
+## [Install using HACS (Home Assistant Community Store)](./Install-using-HACS-(Home-Assistant-Community-Store))
 ## Manual install with AppDaemon
 # How to to choose client
 You need to tell Omnik data logger how to process your inverters logging. What client you can use depends on the inverter type and the possiblities you have in interception the logger traffic.
