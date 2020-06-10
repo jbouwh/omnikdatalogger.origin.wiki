@@ -1,1 +1,1 @@
-[Installation](wiki#installation)
+[Installation](#installation)
