@@ -1,6 +1,6 @@
 # Installation
 Choose one of the follwing method's:
-## [Install using git/download as a daemon (linux)](https://github.com/jbouwh/omnikdatalogger/wiki/Install-using-git-download-as-a-daemon-(linux))
+## [Install using git/download as a daemon (linux)](./jbouwh/omnikdatalogger/wiki/Install-using-git-download-as-a-daemon-(linux))
 ## Install using HACS (Home Assistant Community Store)
 ## Manual install with AppDaemon
 # How to to choose client
