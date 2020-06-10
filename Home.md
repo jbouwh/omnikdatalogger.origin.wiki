@@ -22,12 +22,12 @@ These clients get the data indirectly from the cloud services using your Omnik p
 ***
 
 # Configure Omnik datalogger client
-## [Configure Local proxy client](./Configure-Local-proxy-client)
+## [Configure `localproxy` client](./Configure-Local-proxy-client)
 ### [Choose the localproxy client plugin(s) to use](./Choose-the-localproxy-client-plugin(s)-to-use)
 ### [Prepare for data interception / setup omnikloggerproxy.py](./Prepare-for-data-interception---setup-omnikloggerproxy.py)
-## [Configure the TCPclient client](./Configure-the-TCPclient-client)
-## [Configure the Omnikportal client](./Configure-the-Omnikportal-client)
-## [Configure the SolarmanPV client](./Configure-the-SolarmanPV-client)
+## [Configure the `TCPclient` client](./Configure-the-TCPclient-client)
+## [Configure the `Omnikportal` client](./Configure-the-Omnikportal-client)
+## [Configure the `SolarmanPV` client](./Configure-the-SolarmanPV-client)
 
 ***
 
