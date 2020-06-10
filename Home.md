@@ -21,5 +21,5 @@ Older inverters (First generation) not be accessed directly, some newer inverter
 ## [Configure the SolarmanPV client](./Configure-the-SolarmanPV-client)
 # Configure Omnik datalogger output plugins
 ## [Configure pvoutput output plugin](./Configure-pvoutput-output-plugin)
-## [Configure MQTT output plugin]()
+## [Configure MQTT output plugin](./Configure-MQTT-output-plugin)
 
