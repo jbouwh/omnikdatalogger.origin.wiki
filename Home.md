@@ -18,8 +18,8 @@ Older inverters (First generation) not be accessed directly, some newer inverter
 ### [Prepare for data interception / setup omnikloggerproxy.py](./Prepare-for-data-interception---setup-omnikloggerproxy.py)
 ## [Configure the TCPclient client](./Configure-the-TCPclient-client)
 ## [Configure the Omnikportal client](./Configure-the-Omnikportal-client)
-## Configure the SolarmanPV client
+## [Configure the SolarmanPV client](./Configure-the-SolarmanPV-client)
 # Configure Omnik datalogger output plugins
-## Configure pvoutput output plugin
+## [Configure pvoutput output plugin]()
 ## Configure MQTT output plugin
 
