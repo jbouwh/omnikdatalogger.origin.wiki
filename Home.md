@@ -21,7 +21,7 @@ These clients get the data indirectly from the cloud services using your Omnik p
 
 ***
 
-# Omnik datalogger client setup
+# Omnik data logger client setup
 ## [Configure `localproxy` client](./Configure-Local-proxy-client)
 ## [Configure the `TCPclient` client](./Configure-the-TCPclient-client)
 ## [Configure the `Omnikportal` client](./Configure-the-Omnikportal-client)
@@ -29,7 +29,7 @@ These clients get the data indirectly from the cloud services using your Omnik p
 
 ***
 
-# Configure Omnik datalogger output plugins
+# Configure Omnik data logger output plugins
 ## [Configure pvoutput output plugin](./Configure-pvoutput-output-plugin)
 ## [Configure MQTT output plugin](./Configure-MQTT-output-plugin)
 
