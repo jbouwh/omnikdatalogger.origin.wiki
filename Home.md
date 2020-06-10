@@ -13,7 +13,7 @@ Older inverters (First generation) not be accessed directly, some newer inverter
 ## [Choose TCPclient as client](./Choose-TCPclient-as-client)
 ## [Choose Omnikportal or Solarman PV](./Choose-Omnikportal-or-Solarman-PV)
 # Configure Omnik datalogger client
-## Configure Local proxy client
+## [Configure Local proxy client](./Configure-Local-proxy-client)
 ### [Choose the localproxy client plugin(s) to use](./Choose-the-localproxy-client-plugin(s)-to-use)
 ### [Prepare for data interception / setup omnikloggerproxy.py](./Prepare-for-data-interception---setup-omnikloggerproxy.py)
 ## Configure the TCPclient client
