@@ -1,4 +1,5 @@
 # Installation
+Choose one of the follwing method's:
 ## Install using git/download as a daemon (linux)
 ## Install using HACS (Home Assistant Community Store)
 ## Manual install with AppDaemon
