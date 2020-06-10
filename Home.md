@@ -23,13 +23,20 @@ These clients get the data indirectly from the cloud services using your Omnik p
 
 # Omnik data logger client setup
 ## [Configure `localproxy` client](./Configure-Local-proxy-client)
+Explained is to inverter traffic can be intercepted to be processed as a trigger.
 ## [Configure the `TCPclient` client](./Configure-the-TCPclient-client)
+Explained is how to setup direct polling (if your inverter supports it)
 ## [Configure the `Omnikportal` client](./Configure-the-Omnikportal-client)
+Explained is how to setup polling the using omnikportal API
 ## [Configure the `SolarmanPV` client](./Configure-the-SolarmanPV-client)
+Explained is how to setup polling the using SolarmanPV API
 
 ***
 
 # Configure Omnik data logger output plugins
 ## [Configure pvoutput output plugin](./Configure-pvoutput-output-plugin)
+This output plugin enables you to publish your logging data to pvoutput.org. Follow the linke to find out how to configure this.
 ## [Configure MQTT output plugin](./Configure-MQTT-output-plugin)
+This output plugin enables you to publish your logging data to MQTT. MQTT is an IoT protocol that can be used in combination with Home Assistant, Domoticz, OpenHab or Homey. The MQTT plugin publishes all elements using the [MQTT Auto discovery guidelines](https://www.home-assistant.io/docs/mqtt/discovery/). When used in combination with Home Assistant this wil automatically create all sensors with appropriate units and icons within Home Assistent using the standaard MQTT integration. 
+Follow the link to find out how to configure this.
 
