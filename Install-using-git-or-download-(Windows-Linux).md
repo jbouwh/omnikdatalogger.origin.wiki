@@ -77,4 +77,33 @@ $ systemd status omnikdatalogger
    CGroup: /system.slice/omnikdatalogger.service
            └─2445 /usr/bin/python3 /usr/local/bin/omniklogger.py --config /etc/omnik/config.ini --interval 360
 ```
- 
+
+## General configuration
+Omnik data logger needs the minimal configuration te be able to work:
+- Configure the `city` key in the `[default]` section. This value defaults to 'Amsterdam' (GMT+1). This setting influences client types use polling to fetch data. Omnik datalogger will disable polling when the sun is down to avoid unnecessary 
+- Configure the `interval` key in the `[default]` section. Without this an interval the application wil only run for one iteration.
+- Configure the `client` key in the `[plugins]' section. Valid clients are valid clients are `localproxy`, `omnikportal`, `solarmanpv` and `tcpclient`
+- Configure the client specific settings in the corresponding section.
+
+If you are a beginner and you have an Omnikportal account, then you are advised to start testing using the `omnikportal` client.
+This client only needs `username` and `password` to be setup in the section `[omnikportal]`
+
+Your minimal `config.ini` could look like:
+
+```
+[default]
+#city=Amsterdam
+#interval=360
+
+[omnikportal]
+
+username = jan@jbsoft.nl
+password = kh10tazb
+
+[plugins]
+#output=pvoutput
+client=omnikportal
+``` 
+
+Output plugins can be configured later.
+
