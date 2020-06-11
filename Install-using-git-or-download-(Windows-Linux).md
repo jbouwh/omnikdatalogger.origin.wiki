@@ -97,8 +97,8 @@ Your minimal `config.ini` could look like:
 
 [omnikportal]
 
-username = jan@jbsoft.nl
-password = kh10tazb
+username = your_username
+password = your_password
 
 [plugins]
 #output=pvoutput
