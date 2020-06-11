@@ -1,5 +1,5 @@
 # Installation
-Choose one of the follwing method's:
+Choose one of the following method's:
 ## [Install using git or download (Windows/Linux)](./Install-using-git-or-download-(Windows-Linux))
 Choose this client if you want to run Omnik Datalogger as a stand-a-lone application.
 ## [Install using HACS (Home Assistant Community Store)](./Install-using-HACS-(Home-Assistant-Community-Store))
@@ -11,7 +11,7 @@ Choose this client if you want to install Omnik Datalogger without HACS.
 
 # How to to choose client setup
 You need to tell Omnik data logger how to process your inverters logging. What client you can use depends on the inverter type and the possiblities you have in interception the logger traffic.
-Older inverters (First generation) not be accessed directly, some newer inverters have a direct interface at port 8899 than can be used. If you registered your inverter at omnikportal.com, you can also grab your data via the omnikportal or SolarmanPV API.
+Older inverters (First generation) not be accessed directly, some newer inverters have a direct interface at port 8899 than can be used. If you registered your inverter at https://www.omnikportal.com, you can also grab your data via the omnikportal or SolarmanPV API.
 ## [Choose Local proxy client](./Choose-Local-proxy-client)
 This client is triggered (pushed) when the inverter logs it's data to the Omnik cloud servers.
 ## [Choose TCPclient as client](./Choose-TCPclient-as-client)
