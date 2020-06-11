@@ -48,9 +48,11 @@ There are three `localproxy` client plugins that can be used. It is possible to 
 To use the `localproxy` client set this as `client` plugin in the section `[plugins]`.
 
 The tree `localproxy` client plugins that can be selected are:
-- `tcp_proxy`
-- `mqtt_proxy`
-- `hassapi`
+- `tcp_proxy`: for stand-a-lone data logging without forwarding.
+- `mqtt_proxy`: logging trigger by MQTT data published by the `omnikloggerproxy.py` script.
+- `hassapi`: loggging trigger through Home Assistant using AppDaemon HASSAPI using MQTT data published by the `omnikloggerproxy.py` script.
 
 Both `mqtt_proxy` and `hassapi` require a `omnikloggerproxy.py` script to be able to intercept the inverters data and forward it to MQTT. The `tcp_proxy` plugin can accept the inverters messages directly, without using `omnikloggerproxy.py`.
 
+Since interception of the logger data requires Network Address Translation, `iptables` with root privileges will be needed on the host. When using Omnik data logger with Home Assistant os, this cannot run at the same host. When using `omnikloggerproxy.py` you can still forward the data to the internet servers of Omnik/Solarman but due to the rerouting challenge you might wat to set up a second instance of `omnikloggerproxy.py` to do the final forarding, This way you can still make use of https://www.omnikportal.com.
+For more information on interception an the Omnik data logger architecture you might want to visit the website. See rry he links in the footer.
