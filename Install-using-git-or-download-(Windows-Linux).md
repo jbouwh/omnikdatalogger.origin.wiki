@@ -19,7 +19,7 @@ To update you local install use `git pull origin master` followed by `git checko
 ## Install using a download
 Download a stable release of the source [from here] and unzip it using your favorite archive tool.
 
-# Run the application from the command line
+## Run the application from the command line
 The actual code base of Omnik Data Logger can be found under `apps/omnikdatalogger/*`. This structure is needed to make it compliant with the Home Assistant Community store.
 
 The active script `apps/omnikdatalogger/omniklogger.py` requires Python 3.7 or higher!
