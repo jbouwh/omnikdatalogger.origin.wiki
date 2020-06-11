@@ -2,6 +2,6 @@ You can [download te latest Omnik data logger release as a ZIP file](https://git
 
 The actual code base of Omnik Data Logger can be found under `apps/omnikdatalogger/*`. This structure is needed to make it compliant with the Home Assistant Community store.
 
-The active script `apps/omnikdatalogger/omnikdatalogger.py` requires Python 3.7 or higher!
+The active script `apps/omnikdatalogger/omniklogger.py` requires Python 3.7 or higher!
 
-The command line takes...
+When using the command line you can only pass the path of config file, the interval and enable debug messages. The use of a config file is critical when using the `omniklogger.py` script.
