@@ -42,7 +42,7 @@ Start it with the command: `python3 apps/omnikdatalogger/omniklogger.py` from th
 When using the command line you can only pass the path of config file, the interval and enable debug messages. The use of a config file is critical when using the `omniklogger.py` script. When using AppDaemon, the use of a `config.ini` is not required.
 
 ### Command line arguments
-There are no required arguments since you can define very thing using the the configuration file. If you not pass it as an argument, Omnik data logger tries to read the configuration from `~/.omnik/config.ini` or `C:\Users\{username}\.omnik\config.ini`.
+There are no required arguments since you can define very thing using the the configuration file. If you not pass it as an argument, Omnik data logger tries to read the configuration from `~/.omnik/config.ini` or `C:\Users\{username}\.omnik\config.ini`. An error will occur if no valid configuration file can be found.
 
 There are only a few command line arguments. The rest of the configuration should be in the configuration file.
 
@@ -50,3 +50,31 @@ The command line arguments accepted include:
 - `--config` to pass the pasth of the `config.ini` file
 - `--debug`to enable debug messages. Very handy during setup.
 - `--interval`. Without a defined interval the application will only run for one iteration. Handy for testing and if your script is to be executed form another script.
+
+### Install as service using systemd
+Instructions and a service template [are provided here](https://github.com/jbouwh/omnikdatalogger/tree/master/scripts/systemd). 
+Make sure to update the script and configuration file location in the service script before you install it.
+
+Edit, adjust and then copy or link `omnikdatalogger.service` to `/lib/systemd/system/omnikdatalogger.service`
+
+Next, enable and start service:
+
+```
+$ sudo systemctl enable omnikdatalogger
+Created symlink /etc/systemd/system/multi-user.target.wants/omnikdatalogger.service → /lib/systemd/system/omnikdatalogger.service.
+$ sudo systemctl start omnikdatalogger
+```
+
+Check if `omnikdatalogger.service` is running correctly:
+
+```
+$ systemd status omnikdatalogger
+● omnikdatalogger.service - Omnik Data Logger service
+   Loaded: loaded (/lib/systemd/system/omnikdatalogger.service; enabled; vendor preset: enabled)
+   Active: active (running) since Tue 2019-06-18 06:55:08 UTC; 4min 36s ago
+ Main PID: 2445 (python3)
+    Tasks: 2 (limit: 4915)
+   CGroup: /system.slice/omnikdatalogger.service
+           └─2445 /usr/bin/python3 /usr/local/bin/omniklogger.py --config /etc/omnik/config.ini --interval 360
+```
+ 
