@@ -31,10 +31,22 @@ To update you local install use `git pull origin master` followed by `git checko
 ## Install using a download
 Download a stable release of the source [from here] and unzip it using your favorite archive tool.
 
+# Usage
 ## Run the application from the command line
 The actual code base of Omnik Data Logger can be found under `apps/omnikdatalogger/*`. This structure is needed to make it compliant with the Home Assistant Community store.
 
 The active script `apps/omnikdatalogger/omniklogger.py` requires Python 3.7 or higher!
 
+Start it with the command: `python3 apps/omnikdatalogger/omniklogger.py` from the main directory folder.
+
 When using the command line you can only pass the path of config file, the interval and enable debug messages. The use of a config file is critical when using the `omniklogger.py` script. When using AppDaemon, the use of a `config.ini` is not required.
 
+### Command line arguments
+There are no required arguments since you can define very thing using the the configuration file. If you not pass it as an argument, Omnik data logger tries to read the configuration from `~/.omnik/config.ini` or `C:\Users\{username}\.omnik\config.ini`.
+
+There are only a few command line arguments. The rest of the configuration should be in the configuration file.
+
+The command line arguments accepted include:
+- `--config` to pass the pasth of the `config.ini` file
+- `--debug`to enable debug messages. Very handy during setup.
+- `--interval`. Without a defined interval the application will only run for one iteration. Handy for testing and if your script is to be executed form another script.
