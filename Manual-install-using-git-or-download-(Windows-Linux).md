@@ -110,4 +110,6 @@ Output plugins can be configured later.
 More information about the general configuration options [you can find here](/jbouwh/omnikdatalogger#general-settings
 ).
 
-Continue with [How to choose `client` setup](/jbouwh/omnikdatalogger/wiki#how-to-choose-client-setup)
+***
+
+### Continue with [Select a client for data collection](/jbouwh/omnikdatalogger/wiki#select-a-client-for-data-collection)
