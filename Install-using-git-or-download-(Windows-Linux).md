@@ -8,6 +8,9 @@ Additional to need to install [additional python libraries](https://github.com/j
 - cachetools
 - pytz
 - paho-mqtt
+Use pip to install the comply to the requirements using:
+`pip3 install configparser requests cachetools pytz paho-mqtt` (Windows)
+`sudo pip3 install configparser requests cachetools pytz paho-mqtt` (Linux)
 
 ## Install using git
 Make sure to install git at your host. Using Linux use your packet manager to install git. On Debian based systems (such as Raspbian and Ubuntu) and can use `sudo apt-get install git`. On windows install [git for windows](https://gitforwindows.org/).
