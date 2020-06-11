@@ -9,7 +9,7 @@ Choose this client if you want to install Omnik Datalogger without HACS.
 
 ***
 
-# Select and configure best `client` to collect data
+# Select and configure the _client_ to collect data
 You need to tell Omnik data logger how to process your inverters logging. What client you can use depends on the inverter type and the possiblities you have in interception the logger traffic.
 Older inverters (First generation) not be accessed directly, some newer inverters have a direct interface at port 8899 than can be used. If you registered your inverter at https://www.omnikportal.com, you can also grab your data via the omnikportal or SolarmanPV API.
 ## [Choose Local proxy client](./Choose-Local-proxy-client)
