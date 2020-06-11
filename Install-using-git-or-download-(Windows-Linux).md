@@ -1,11 +1,28 @@
+# Manual installation 
 You can [download te latest Omnik data logger release as a ZIP file](https://github.com/jbouwh/omnikdatalogger/releases) or use `git clone https://github.com/jbouwh/omnikdatalogger` to get the latest master update.
 
+In any case you need to have a recent working Python 3 installation.
+Additional to need to install [additional python libraries](https://github.com/jbouwh/omnikdatalogger/blob/master/requirements.txt):
+- configparser
+- requests
+- cachetools
+- pytz
+- paho-mqtt
+
+## Install using git
+Make sure to install git at your host. Using Linux use your packet manager to install git. On Debian based systems (such as Raspbian and Ubuntu) and can use `sudo apt-get install git`. On windows install [git for windows](https://gitforwindows.org/).
+To get the latest master use `git clone https://github.com/jbouwh/omnikdatalogger' to get the software`
+To checkout to a specfic stable version, in the sub folder subsequently enter e.g. `git checkout tags/v0.96-RC3`.
+To revert to the latest update use the command: `git checkout master`.
+To update you local install use `git pull origin master` followed by `git checkout tags/v0.96-RC3`.
+
+## Install using a download
+Download a stable release of the source [from here] and unzip it using your favorite archive tool.
+
+# Run the application from the command line
 The actual code base of Omnik Data Logger can be found under `apps/omnikdatalogger/*`. This structure is needed to make it compliant with the Home Assistant Community store.
 
 The active script `apps/omnikdatalogger/omniklogger.py` requires Python 3.7 or higher!
 
 When using the command line you can only pass the path of config file, the interval and enable debug messages. The use of a config file is critical when using the `omniklogger.py` script. When using AppDaemon, the use of a `config.ini` is not required.
 
-## Using git
-To get the latest master use `git clone https://github.com/jbouwh/omnikdatalogger' to get the software`
-To update an existing install use `git pull origin master`
