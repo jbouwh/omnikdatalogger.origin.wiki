@@ -6,16 +6,20 @@ You can [download te latest Omnik data logger release as a ZIP file](https://git
 to get the latest master update.
 
 In any case you need to have a recent working Python 3 installation. Version should be 3.7+.
+- Linux: `sudo apt-get install python3 python3-pip`
+- Windows: [Download from python.org](https://www.python.org/downloads/windows/) Choose the latest Python 3 Release.
 
-Additional to need to install [additional python libraries](https://github.com/jbouwh/omnikdatalogger/blob/master/requirements.txt):
+For Omnik data logger additional you will need to to install the following [python libraries](https://github.com/jbouwh/omnikdatalogger/blob/master/requirements.txt):
 - configparser
 - requests
 - cachetools
 - pytz
 - paho-mqtt
+
 Use pip to install the comply to the requirements using:
 - `pip3 install configparser requests cachetools pytz paho-mqtt` (Windows)
 - `sudo pip3 install configparser requests cachetools pytz paho-mqtt` (Linux)
+Pip is included with Python3 for Windows. On linux you can add pip support using the command `sudo apt-get install python3-pip`.
 
 ## Install using git
 Make sure to install git at your host. Using Linux use your packet manager to install git. On Debian based systems (such as Raspbian and Ubuntu) and can use `sudo apt-get install git`. On windows install [git for windows](https://gitforwindows.org/).
