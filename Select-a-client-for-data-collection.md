@@ -41,9 +41,11 @@ In behaviour the `solarmanpv` client is much similar to the `omnikportal` client
 
 ## Pushing client
 When using the command line, you also must set an positive interval or else the client will stop after receiving and processing one data package. The interval time it self is not used. Using AppDaemon setting an interval time is not needed.
+
 The `localproxy` client can be used to push incoming inverter data to the output plugins without delays.
 There are three `localproxy` client plugins that can be used. It is possible to configure all plugins silmultanious, but most of the times you will only use one of the `localproxy` plugin's.
-
+### `localproxy` client
+To use the `localproxy` client set this as `client` plugin in the section `[plugins]`
 The tree `localproxy` client plugins that can be selected are:
 - `tcp_proxy`
 - `mqtt_proxy`
