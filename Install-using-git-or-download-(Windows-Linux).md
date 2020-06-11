@@ -1,5 +1,9 @@
 # Manual installation 
-You can [download te latest Omnik data logger release as a ZIP file](https://github.com/jbouwh/omnikdatalogger/releases) or use `git clone https://github.com/jbouwh/omnikdatalogger` to get the latest master update.
+You can [download te latest Omnik data logger release as a ZIP file](https://github.com/jbouwh/omnikdatalogger/releases) or use:
+
+`git clone https://github.com/jbouwh/omnikdatalogger`
+
+to get the latest master update.
 
 In any case you need to have a recent working Python 3 installation. Version should be 3.7+.
 
