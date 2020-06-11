@@ -1,6 +1,6 @@
 # Installation
 Choose one of the follwing method's:
-## [Install using git or download (Windows/Linux)](./Install-using-git-download-as-a-daemon-(linux))
+## [Install using git or download (Windows/Linux)](./Install-using-git-or-download-(Windows-Linux))
 Choose this client if you want to run Omnik Datalogger as a stand-a-lone application.
 ## [Install using HACS (Home Assistant Community Store)](./Install-using-HACS-(Home-Assistant-Community-Store))
 Choose this installation method if you want to use the [Home Assistant Community Store](https://hacs.xyz).
