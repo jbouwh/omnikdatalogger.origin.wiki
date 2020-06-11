@@ -42,7 +42,7 @@ Start it with the command: `python3 apps/omnikdatalogger/omniklogger.py` from th
 When using the command line you can only pass the path of config file, the interval and enable debug messages. The use of a config file is critical when using the `omniklogger.py` script. When using AppDaemon, the use of a `config.ini` is not required.
 
 ### Command line arguments
-There are no required arguments since you can define very thing using the the configuration file. If you not pass it as an argument, Omnik data logger tries to read the configuration from `~/.omnik/config.ini` or `C:\Users\{username}\.omnik\config.ini`. An error will occur if no valid configuration file can be found.
+There are no required arguments since you can define every thing using the the configuration file. If you not pass the the configuration file as an argument, Omnik data logger tries to read the configuration from `~/.omnik/config.ini` or `C:\Users\{username}\.omnik\config.ini`. An error will occur if no valid configuration file could be opened.
 
 There are only a few command line arguments. The rest of the configuration should be in the configuration file.
 
@@ -80,7 +80,7 @@ $ systemd status omnikdatalogger
 
 ## General configuration
 Omnik data logger needs the minimal configuration te be able to work:
-- Configure the `city` key in the `[default]` section. This value defaults to 'Amsterdam' (GMT+1). This setting influences client types use polling to fetch data. Omnik datalogger will disable polling when the sun is down to avoid unnecessary 
+- Configure the `city` key in the `[default]` section. This value defaults to 'Amsterdam' (GMT+1), change this to a [city recognized by the Phython Astral module](https://astral.readthedocs.io/en/latest/#cities). This setting influences client types use polling to fetch data. Omnik datalogger will disable polling when the sun is down to avoid unnecessary 
 - Configure the `interval` key in the `[default]` section. Without this an interval the application wil only run for one iteration.
 - Configure the `client` key in the `[plugins]' section. Valid clients are valid clients are `localproxy`, `omnikportal`, `solarmanpv` and `tcpclient`
 - Configure the client specific settings in the corresponding section.
