@@ -8,7 +8,7 @@ If you have an Omnikportal account, you can use the `omnikportal` and `solarmanp
 The `tcpclient` is also polled at a regular interval, but is trying to access your inverter directly. Not all inverter logger modules are compatibel with this client. If your datalogger supports direct access this means you can decide your self how often your inverter data is polled. You will get detailed information and still will be able to use omnikportal as well. So this client is preferred if this works for you.
 
 ### `tcpclient` client
-To use the `tcpclient` client set this as `client` plugin in the section `[plugins]'
+To use the `tcpclient` client set this as `client` plugin in the section `[plugins]`
 Note: The `tcpclient` was not tested on a real datalogger, but by simulation. The plant id section in the configuration is used by Omnik data logger to store inverter serial number, logger serial number, ip address (and pvoutput system_id). Use the plant id from omnik portal or choose one you self and create the section. Make a section for each logger.
 In the section `tcpclient` configure the key `plant_id_list` with a list of all plant id's. The `tcpclient` will poll the configured plants and only accept data from inverters if the serial number matches the one that is configured for the inverter that is polled.
 
@@ -34,7 +34,7 @@ This client only requires a username and password. This API is secure but is les
 
 ### `solarmanpv` client
 To use the `solarmanpv` client set this as `client` plugin in the section `[plugins]`
-Like the `omnikportal` client the `solarmanpv` client needs a username and password. An advantage to the omnikportal client might be the better quality of the returned current power and a better API stability. Disadvantage is that this API is not secure since the data is not encrypted and the password is send as MD5 hash, which is not secure. Additional you will need to configure the plant Id's that are accessible with your account. The API documentation is not available. No service was discovered to get the plant id. You can find the plant id easily by visiting https://www.omnikportal.com. After logging in the plant id is the number in your URL. E.g. in URL `https://www.omnikportal.com/Terminal/TerminalMain.aspx?pid=123` your plant id = 123.
+Like the `omnikportal` client the `solarmanpv` client needs a username and password. An advantage to the omnikportal client might be the better quality of the returned current power and a better API stability. Disadvantage is that this API is not secure since the data is not encrypted and the password is send as MD5 hash, which is not secure. Additional you will need to configure the plant Id's that are accessible with your account. The API documentation is not available. No service was discovered to get the plant id. You can find the plant id easily by visiting https://www.omnikportal.com. After logging in the plant id is the number in your URL. E.g. in URL `https://www.omnikportal.com/Terminal/TerminalMain.aspx?pid=123` your plant id = `123`.
 In behaviour the `solarmanpv` client is much similar to the `omnikportal` client.
 
 ## Pushing client
