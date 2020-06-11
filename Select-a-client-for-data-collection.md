@@ -46,5 +46,6 @@ The tree `localproxy` client plugins that can be selected are:
 - `tcp_proxy`
 - `mqtt_proxy`
 - `hassapi`
+
 Both `mqtt_proxy` and `hassapi` require a `omnikloggerproxy.py` script to be able to intercept the inverters data and forward it to MQTT. The `tcp_proxy` plugin can accept the inverters messages directly, without using `omnikloggerproxy.py`.
 
