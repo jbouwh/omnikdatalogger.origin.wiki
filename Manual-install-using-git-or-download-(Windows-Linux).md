@@ -107,3 +107,5 @@ client=omnikportal
 
 Output plugins can be configured later.
 
+More information about the general configuration options [you can find here](/jbouwh/omnikdatalogger#general-settings
+).
