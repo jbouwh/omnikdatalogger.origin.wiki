@@ -31,7 +31,7 @@ omnik_datalogger:
 This is similar to:
 ```ini
 [default]
-  test
+  default_key = test
 [section]
   key = keyvalue
   list = list_entry1, list_entry2
