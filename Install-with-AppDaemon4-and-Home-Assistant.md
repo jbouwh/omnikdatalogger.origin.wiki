@@ -37,6 +37,11 @@ This is similar to:
   key = keyvalue
   list = list_entry1, list_entry2
 ```
+`module` and `class` are hardcoded identifiers. They must be:
+```yaml
+module: omniklogger
+class: HA_OmnikDataLogger
+```
 Make sure te use a single quote (') around numbers if they are used as key's.
 It is still possible to configure `config.ini` but that is not advise, when using AppDaemon.
 > To be able to easily edit the configuration with Home Assistant use the '**File editor**' add-on from the built-in store of Home Assistant.
