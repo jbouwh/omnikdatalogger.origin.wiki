@@ -1,5 +1,5 @@
 [AppDaemon4](https://appdaemon.readthedocs.io/en/latest/) is Phyton based framework for running Python applications as a service. It has an integration with MQTT and The Home Assistant API.
-Applications can be configured using a central yaml file. If your application is upgraded or your configuration is changed, AppDaemon automatically detects this and reloads the changed modules. When the configuration is changed, AppDaemon will call the applications terminate() hook and and will call initialize after the change has been completed. This makes it very user friendly in use. Assuming you will use AppDaemon4 in combination with Home Assistant it is good to know you can install AppDaemon from the built-in Home Assistant Community Add-ons. The [README.md show the configuration for AppDaemon](https://github.com/jbouwh/omnikdatalogger#configuration-using-appsyaml-appdeamon-with-possible-homeassistant-integration).
+Applications can be configured using a central yaml file. If your application is upgraded or your configuration is changed, AppDaemon automatically detects this and reloads the changed modules. When the configuration is changed, AppDaemon will call the applications terminate() hook and and will call initialize after the change has been completed. This makes it very user friendly in use. Assuming you will use AppDaemon4 in combination with Home Assistant it is good to know you can install AppDaemon from the built-in Home Assistant Community Add-ons. The [README.md shows how to do the configuration for AppDaemon it self](https://github.com/jbouwh/omnikdatalogger#configuration-using-appsyaml-appdeamon-with-possible-homeassistant-integration).
 
 ## Downloading and installing
 After you have set up AppDaemon [download the latest release of Omnik Data logger here](https://github.com/jbouwh/omnikdatalogger/releases).
@@ -10,6 +10,14 @@ For a manual install, unzip in the folder `/config/appdaemon/`. The program file
 For the conveniance of an ease upgrade you can also install Omnik Data logger with HACS, The Home Assistant Community Store. This setup will take some time but will save you time when updates are to be installed.
 
 ### Continue with [Automated setup using HACS](/jbouwh/omnikdatalogger/wiki/Install-using-HACS-(Home-Assistant-Community-Store))
+
+## Configuration of Omnik Datalogger using AppDaemon4
+The location of the config file for Omnik data logger, when used with Home Assistant is `/config/appdaemon/apps/apps.yaml`. An [example is in the README.md](https://github.com/jbouwh/omnikdatalogger/wiki/Install-using-HACS-(Home-Assistant-Community-Store)).
+The configuration of all AppDaemon apps has to be configured through this file. To tell AppDaemon to call Omnik Data Logger make sure you enter at least the following configuration:
+```yaml
+
+``` 
+> To be able to easily edit the configuration with Home Assistant use the 'File editor' add-on from the built-in store ofe Home Assistant.
 
 ***
 
