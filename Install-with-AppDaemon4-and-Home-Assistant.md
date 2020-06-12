@@ -37,7 +37,7 @@ This is similar to:
   key = keyvalue
   list = list_entry1, list_entry2
 ```
-`module` and `class` are hardcoded identifiers. They must be:
+`module` and `class` are hardcoded identifiers. They must be present in the yaml configuration:
 ```yaml
 module: omniklogger
 class: HA_OmnikDataLogger
