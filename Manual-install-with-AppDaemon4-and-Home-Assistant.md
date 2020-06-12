@@ -4,7 +4,12 @@ Applications can be configured using a central yaml file. If your application is
 ## Downloading and installing
 After you have set up AppDaemon [download the latest release of Omnik Data logger here](https://github.com/jbouwh/omnikdatalogger/releases).
 For a manual install, unzip in the folder `/config/appdaemon/`. The program files then will be installed in `/config/appdaemon/apps/omnikdatalogger/*`. Installing of the code with Home Assistant requires requires an addon to access Home Assistant. Advised addons for file access are:
--  Terminal & SSH: Use SFTP (FTP over SSH) using a supported client, such as `winscp` or use the terminal and download the zip from the command line.
+-  Terminal & SSH: Use SFTP (FTP over SSH) using a supported client, such as `winscp` or use the terminal and download the zip from the command line using the command's: `wget {url-to-download}` and `unzip {downloadedfile}.zip`. To use Terminal & SSH it is advised to create a key pair en configure the public key for access. An alternative is settin a username and password for access. The advantage of this plugin is that there is alse a web interface for the terminal that integrates with Home Assistant. 
+- Samba Share: Use Windows explore to map a drive to your install. I have never tried this add on my self, but this should work too.
+
+For the conveniance of an ease upgrade you can also install Omnik Data logger with HACS, The Home Assistant Community Store. This setup will take some time but will save you time when updates are to be installed.
+
+### Continue with [Automated setup using HACS]()
 
 ***
 
