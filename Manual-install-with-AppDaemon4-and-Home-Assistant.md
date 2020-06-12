@@ -9,7 +9,7 @@ For a manual install, unzip in the folder `/config/appdaemon/`. The program file
 
 For the conveniance of an ease upgrade you can also install Omnik Data logger with HACS, The Home Assistant Community Store. This setup will take some time but will save you time when updates are to be installed.
 
-### Continue with [Automated setup using HACS](https://github.com/jbouwh/omnikdatalogger/wiki/Install-using-HACS-(Home-Assistant-Community-Store))
+### Continue with [Automated setup using HACS](/jbouwh/omnikdatalogger/wiki/Install-using-HACS-(Home-Assistant-Community-Store))
 
 ***
 
