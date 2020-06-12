@@ -20,7 +20,7 @@ omnik_datalogger:
 # General options
   module: omniklogger
   class: HA_OmnikDataLogger
-#Example how the sections, keys and lists are configured.
+# Example how the sections, keys and lists are configured.
 # Do not copy this in your configuration!
   default_key: test
   section:
