@@ -439,7 +439,12 @@ key | optional | type | default | description
 -- | --| -- | -- | --
 `plant_id_list` | False | list | _(none)_ | List with the plant id's you monitor. Details for the plant are set under `[plant_id]`. Every plant has its own section.
 
-#### Plant settings under `'plant_id'` in `apps.yaml` or `[plant_id]` `config.ini` configuration options
+### TCPclient client settings under `tcpclient` in `apps.yaml` or `[solarmanpv]` `config.ini` configuration options
+key | optional | type | default | description
+-- | --| -- | -- | --
+`plant_id_list` | False | list | _(none)_ | List with the plant id's you want to be monitored. Details for the plant are set under `[plant_id]`. Every plant has its own section.
+
+#### Plant specific settings under `'plant_id'` in `apps.yaml` or `[plant_id]` `config.ini` configuration options
 Details for the plant are set under `[plant_id]`. Every plant has its own section. Possible keys are:
 key | optional | type | default | description
 -- | --| -- | -- | --
