@@ -15,9 +15,30 @@ For the conveniance of an ease upgrade you can also install Omnik Data logger wi
 The location of the config file for Omnik data logger, when used with Home Assistant is `/config/appdaemon/apps/apps.yaml`. An [example is in the README.md](https://github.com/jbouwh/omnikdatalogger/wiki/Install-using-HACS-(Home-Assistant-Community-Store)).
 The configuration of all AppDaemon apps has to be configured through this file. To tell AppDaemon to call Omnik Data Logger make sure you enter at least the following configuration:
 ```yaml
-
+# The instance name is omnik_datalogger, this can be changed. Multiple instances are supported.
+omnik_datalogger:
+# General options
+  module: omniklogger
+  class: HA_OmnikDataLogger
+#Example how the sections, keys and lists are configured
+  default_key: test
+  section:
+    key: keyvalue
+    list:
+      - list_entry1
+      - list_entry2
 ``` 
-> To be able to easily edit the configuration with Home Assistant use the 'File editor' add-on from the built-in store ofe Home Assistant.
+This is similar to:
+```ini
+[default]
+  test
+[section]
+  key = keyvalue
+  list = list_entry1, list_entry2
+```
+Make sure te use a single quote (') around numbers if they are used as key's.
+It is still possible to configure `config.ini` but that is not advise, when using AppDaemon.
+> To be able to easily edit the configuration with Home Assistant use the 'File editor' add-on from the built-in store of Home Assistant.
 
 ***
 
