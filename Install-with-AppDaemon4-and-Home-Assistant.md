@@ -43,7 +43,7 @@ module: omniklogger
 class: HA_OmnikDataLogger
 ```
 Make sure te use a single quote (') around numbers if they are used as key's.
-It is still possible to configure `config.ini` but that is not advise, when using AppDaemon.
+It is still possible to configure `config.ini` or combine with yaml, but that is not advisable, when using AppDaemon.
 > To be able to easily edit the configuration with Home Assistant use the '**File editor**' add-on from the built-in store of Home Assistant.
 
 ***
