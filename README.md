@@ -21,8 +21,8 @@ Special thanks to Wouter van der Zwan for his code (https://github.com/Woutrrr/O
 You can find severals apps for reading out Omnik solar inverters directly. But many inverters are older and cannot be read out directly in an easy way. If your solar system was connected to (https://www.omnikportal.com) then you can now integrate easy with Home Assistant and pvoutput.org.
 Since the omnikportal is having outages many times, an alternative would be welcome. There is an alternative portal at [SolarMAN](https://www.solarmanpv.com/portal) where you can login with your existing account and all of your data is being preserved.
 But as you could read in the introduction you can now also intercept the data traffic of your Omnik Wi-Fi module and optional still forward. 
-The code has a pluggable client module and two new modules (localproxy and tcpclient) have been developed.
-The existing client modules `solarmanpv` and `omnikportal have now been expanded with two new modules (localproxy and tcpclient).
+The code has a pluggable client module and two new modules (`localproxy` and `tcpclient`) have been developed.
+The existing client modules `solarmanpv` and `omnikportal` now have been expanded with two new modules (`localproxy` and `tcpclient`).
 Make sure to update your configuration and configure the `client` key onther the plugins section. The new module `localproxy` supports local captured logging. Access is not required, but you need accces to your router to add a static route to reroute the loggers traffic.
 This module disables logging to omnikportal or solarmanpv and captures the data in your local network by simulating the backend.
 
