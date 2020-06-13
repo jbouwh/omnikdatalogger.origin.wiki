@@ -112,4 +112,4 @@ More information about the general configuration options [you can find here](/jb
 
 ***
 
-### Continue with [Select a client for data collection](/jbouwh/omnikdatalogger/wiki#select-a-client-for-data-collection)
+### Continue with [Select a client for data collection](/jbouwh/omnikdatalogger/wiki/Select-a-client-for-data-collection)
