@@ -10,8 +10,7 @@ Choose this installation method if you want to use the [Home Assistant Community
 ***
 
 # [Select a _client_ for data collection](Select-a-client-for-data-collection)
-You need to tell Omnik data logger how to process your inverters logging. What client you can use depends on the inverter type and the possiblities you have in interception the logger traffic.
-Older inverters (First generation) not be accessed directly, some newer inverters have a direct interface at port 8899 than can be used. If you registered your inverter at https://www.omnikportal.com, you can also grab your data via the omnikportal or SolarmanPV API.
+Read about the different client catagories and choose the client that fits best.
 ## [Choose Local proxy client](./Choose-Local-proxy-client)
 This client is triggered (pushed) when the inverter logs it's data to the Omnik cloud servers.
 ## [Choose TCPclient as client](./Choose-TCPclient-as-client)
