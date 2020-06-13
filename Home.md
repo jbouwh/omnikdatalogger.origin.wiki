@@ -1,10 +1,10 @@
 # Installation
 Choose one of the following method's:
-## [Manual install using git or download (Windows/Linux)](./Manual-install-using-git-or-download-(Windows-Linux))
+## [Manual install using git or download (Windows/Linux)](Manual-install-using-git-or-download-(Windows-Linux))
 > Choose this client if you want to run Omnik Datalogger as a stand-a-lone application.
-## [Install with AppDaemon4 and Home Assistant](./Install-with-AppDaemon4-and-Home-Assistant)
+## [Install with AppDaemon4 and Home Assistant](Install-with-AppDaemon4-and-Home-Assistant)
 > Choose this client if you want to install Omnik Datalogger without HACS.
-## [Install using HACS (Home Assistant Community Store)](./Install-using-HACS-(Home-Assistant-Community-Store))
+## [Install using HACS (Home Assistant Community Store)](Install-using-HACS-(Home-Assistant-Community-Store))
 > Choose this installation method if you want to use the [Home Assistant Community Store](https://hacs.xyz).
 
 ***
@@ -20,14 +20,14 @@ Choose one of the following method's:
 
 ***
 
-# Omnik data logger client setup
-## [Configure `localproxy` client](./Configure-Local-proxy-client)
+# [Omnik data logger client setup](Omnik-data-logger-Client-setup)
+## Configure [`localproxy` client](Omnik-data-logger-Client-setup#Configure-Local-proxy-client)
 > Explained is to inverter traffic can be intercepted to be processed as a trigger.
-## [Configure the `TCPclient` client](./Configure-the-TCPclient-client)
+## Configure the [`TCPclient` client](Omnik-data-logger-Client-setup#Configure-the-TCPclient-client)
 > Explained is how to setup direct polling (if your inverter supports it)
-## [Configure the `Omnikportal` client](./Configure-the-Omnikportal-client)
+## Configure the [`Omnikportal` client](Omnik-data-logger-Client-setup#Configure-the-Omnikportal-client)
 > Explained is how to setup polling the using omnikportal API
-## [Configure the `SolarmanPV` client](./Configure-the-SolarmanPV-client)
+## Configure the [`SolarmanPV` client](Omnik-data-logger-Client-setup#Configure-the-SolarmanPV-client)
 > Explained is how to setup polling the using SolarmanPV API
 
 ***
