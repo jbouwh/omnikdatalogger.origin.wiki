@@ -40,6 +40,10 @@ Each id should correspond with the **plant_id** stored at witch your logger data
 Add the [`client` key the section **plugins** and set its value to **omnikportal**](https://github.com/jbouwh/omnikdatalogger#omnikportal-client-settings-under-omnikportal-in-appsyaml-or-omnikportal-in-configini-configuration-options).
 This section does **NOT** have a key **plant_id_list** containing a list of the plants that are to be processed. The plant_id's are retreived by the client using the API.
 Each id should correspond with the **plant_id** stored at witch your logger data is stored at omnik portal. To find the plant_id, login to the omnik portal and find the pid in the URL. The data feed to the output plugins the inverter serial number, you can configure manually this using the plant specific settings.
+
+For this client `username` and `password` are critical keys that must be configured.
 > See for more details the [README.md](https://github.com/jbouwh/omnikdatalogger#plant-specific-settings-under-plant_id-in-appsyaml-or-plant_id-configini-configuration-options)
 # `solarmanpv` client setup
 Add the [`client` key the section **plugins** and set its value to **solarmanpv**](https://github.com/jbouwh/omnikdatalogger#solarmanpv-client-settings-under-solarmanpv-in-appsyaml-or-solarmanpv-in-configini-configuration-options). Unfortunately the plant_id can not determined by the API, so it needs to be configured by hand. That is why this section must have a key **plant_id_list** containing a list of the plants that are to be processed.
+
+For this client `username` and `password` are critical keys that must be configured.
