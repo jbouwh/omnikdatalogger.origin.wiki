@@ -1,4 +1,6 @@
-## [Choose the localproxy client plugin(s) to use](./Choose-the-localproxy-client-plugin(s)-to-use)
+# `localproxy` client setup
+The `localproxy` client requires at least one `localproxy` plugin te be setup.
+## Choose the localproxy client plugin(s) to use
 The local proxy client can process the intercepted inverters logging. There are three approaches to achieve this:
 1. Listen directly to the inverters traffic. This requires rerouting and Network Address Translation in your local network.
 2. Subscribe to an object created using `omnikloggerproxy.py`. Here you can subscribe to an MQTT attribute of use the built-in HASSAPI of AppDaemon.
