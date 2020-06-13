@@ -32,8 +32,6 @@ sys_id = <YOUR SYSTEM ID>
 ```
 The `logger_sn` will be used to make the request to `inverter_address`. The `inverter_sn` will be checked against the serial number of the inverter.
 
-***
-
 ### [Continue configuring the `tcpclient` client](Omnik-data-logger-Client-setup#tcpclient-client-setup)
 
 ***
@@ -41,8 +39,6 @@ The `logger_sn` will be used to make the request to `inverter_address`. The `inv
 ### `omnikportal` client
 To use the `omnikportal` client set this as `client` plugin in the section `[plugins]`
 This client only requires a username and password. This API is secure but is less accurate when it comes to reporting of the current power. Further this API only gives the general logging information, not the details.
-
-***
 
 ### [Continue configuring the `omnikportal` client](Omnik-data-logger-Client-setup#omnikportal-client-setup)
 
@@ -53,8 +49,6 @@ To use the `solarmanpv` client set this as `client` plugin in the section `[plug
 Like the `omnikportal` client the `solarmanpv` client needs a username and password. An advantage to the omnikportal client might be the better quality of the returned current power and a better API stability. Disadvantage is that this API is not secure since the data is not encrypted and the password is send as MD5 hash, which is not secure. Additional you will need to configure the plant Id's that are accessible with your account. The API documentation is not available. No service was discovered to get the plant id. You can find the plant id easily by visiting https://www.omnikportal.com. After logging in the plant id is the number in your URL. E.g. in URL `https://www.omnikportal.com/Terminal/TerminalMain.aspx?pid=123` your plant id = `123`.
 In behaviour the `solarmanpv` client is much similar to the `omnikportal` client.
 
-***
-
 ### [Continue configuring the `solarmanpv` client](Omnik-data-logger-Client-setup#solarmanpv-client-setup)
 
 ***
@@ -64,6 +58,7 @@ When using the command line, you also must set an positive interval or else the 
 
 The `localproxy` client can be used to push incoming inverter data to the output plugins without delays.
 There are three `localproxy` client plugins that can be used. It is possible to configure all plugins silmultanious, but most of the times you will only use one of the `localproxy` plugin's.
+
 ### `localproxy` client
 To use the `localproxy` client set this as `client` plugin in the section `[plugins]`.
 
@@ -76,7 +71,5 @@ Both `mqtt_proxy` and `hassapi` require a `omnikloggerproxy.py` script to be abl
 
 Since interception of the logger data requires Network Address Translation, `iptables` with root privileges will be needed on the host. When using Omnik data logger with Home Assistant os, this cannot run at the same host. When using `omnikloggerproxy.py` you can still forward the data to the internet servers of Omnik/Solarman but due to the rerouting challenge you might wat to set up a second instance of `omnikloggerproxy.py` to do the final forarding, This way you can still make use of https://www.omnikportal.com.
 For more information on interception an the [Omnik data logger architecture](https://jbsoft.nl/site/omnik-datalogger/omnik-datalogger-architecture/) you might want to visit the [website](https://jbsoft.nl/site/omnik-datalogger/). See also the links in the footer.
-
-***
 
 ### [Continue configuring the `localproxy` client](Omnik-data-logger-Client-setup#localproxy-client-setup)
