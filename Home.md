@@ -11,9 +11,9 @@ Choose this installation method if you want to use the [Home Assistant Community
 
 # [Select a _client_ for data collection](Select-a-client-for-data-collection)
 Read about the different client catagories and choose the client that fits best.
-## Choose [Local proxy client](./Local-proxy-client)
+## Choose [Local proxy client](Select-a-client-for-data-collection#Local-proxy-client)
 This client is triggered (pushed) when the inverter logs it's data to the Omnik cloud servers.
-## Choose [TCPclient as client](./TCPclient-client-plugin)
+## Choose [TCPclient as client](Select-a-client-for-data-collection#tcpclient-client)
 This client polls the inverter directly at a fixed interval. Use this client if your inverter can support this.
 ## Choose [Omnikportal or Solarman PV](./Omnikportal-or-Solarman-PV-client-plugin)
 These clients get the data indirectly from the cloud services using your Omnik portal username and password. 
