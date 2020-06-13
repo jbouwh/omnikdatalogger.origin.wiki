@@ -12,4 +12,4 @@ Now you can install **Omnik Data Logger** from HACS.
 
 ***
 
-### Continue with [Configuration of Omnik data logger](/jbouwh/omnikdatalogger/wiki/Install-with-AppDaemon4-and-Home-Assistant#configuration-of-omnik-datalogger-using-appdaemon4)
+### Continue with [Configuration of Omnik data logger using AppDaemon4](/jbouwh/omnikdatalogger/wiki/Install-with-AppDaemon4-and-Home-Assistant#configuration-of-omnik-datalogger-using-appdaemon4)
