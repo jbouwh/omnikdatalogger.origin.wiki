@@ -17,10 +17,13 @@ This section should have a key **plant_id_list** containing a list of the plants
 Each id should correspond with the **plant_id** stored at witch your logger data is stored at omnik portal. To find the plant_id, login to the omnik portal and find the pid in the URL.
 > See for more details the [README.md](https://github.com/jbouwh/omnikdatalogger#plant-specific-settings-under-plant_id-in-appsyaml-or-plant_id-configini-configuration-options)
 ### Config `tcp_proxy` plugin
-This plugin listens to (forwarded) inverter traffic at TCP port 10004. The section **tcp_proxy** needs to be added to the configuration with the **listen_address** and **listen_port**.
+This plugin listens to (forwarded) inverter traffic at TCP port 10004. The section **tcp_proxy** needs to be added to the configuration with the **listen_address** and **listen_port**. You can only listen if the public IP address is translated to you the internal IP of the host running Omnik data logger. If your host (linux) supports **iptables** have look at [this example script](https://github.com/jbouwh/omnikdatalogger/blob/master/scripts/proxy/iptables_setup_example.sh). If you can use **omnikloggerproxy.py** to forward the data to the internet, then consider to MQTT forwarding. Use the `mqtt_proxy` or `hassapi` plugin to process the data forwarde to MQTT. The Mosquitto MQTT server is a standard add-on for Home Assistant. Many NAS providers also have a MQTT server package in there stores.
 > See for more details the [README.md](https://github.com/jbouwh/omnikdatalogger#tcp_proxy-plugin-for-the-localproxy-client-under-tcp_proxy-in-appsyaml-or-tcp_proxy-configini-configuration-options)
-
 ### Config `mqtt_proxy` plugin
+This plugin assumes you have used [omnikloggerprroxy.py](https://github.com/jbouwh/omnikdatalogger/tree/master/scripts/proxy) for the data interception. Use the MQTT forwarding feature with this script to publish the captured logging data to a MQTT server. When publishing to the Home Assistant MQTT server you can enable [MQTT auto discovery](https://www.home-assistant.io/docs/mqtt/discovery/). Home Assistant then will automatically add the datalogger sensor to your entities. Add the `mqtt_proxy` as a list item to the **localproxy** key onther the section **plugins**.
+Add a new section **mqtt_proxy** to your config and configure the required keys to be able to access the MQTT server you want to use.
+> See for more details the [README.md](https://github.com/jbouwh/omnikdatalogger#mqtt_proxy-plugin-for-the-localproxy-client-under-mqtt_proxy-in-appsyaml-or-mqtt_proxy-configini-configuration-options)
+
 ### Config `hassapi` plugin
 
 # `tcpclient` client setup
