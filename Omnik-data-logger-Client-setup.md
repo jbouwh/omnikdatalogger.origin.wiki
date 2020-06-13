@@ -11,7 +11,7 @@ To be able to listen to your inverters messages you should know that your invert
 Read [this page](https://jbsoft.nl/site/omnik-datalogger/logger-interception-using-omnik-datalogger/) to learn more about the interception of the inverters datalogging, forwarding to MQTT or TCP.
 > Omnik data logger `localproxy` plugin cannot directy proces your inverters data without Network Address Translation.
 ## Setup configuration for `localproxy`
-Add the [`client` key the section **plugins** and set its value to **localproxy**](https://github.com/jbouwh/omnikdatalogger#localproxy-client-settings-under-localproxy-in-appsyaml-or-solarmanpv-configini-configuration-options).
+Add the [`client` key the section **plugins** and set its value to **localproxy**](https://github.com/jbouwh/omnikdatalogger#localproxy-client-settings-under-localproxy-in-appsyaml-or-localproxy-in-configini-configuration-options).
 This section should have a key **plant_id_list** containing a list of the plants that are to be processed.
 
 Each id should correspond with the **plant_id** stored at witch your logger data is stored at omnik portal. To find the plant_id, login to the omnik portal and find the **pid** in the URL, this is the `plant_id`. The serial number of your Wi-Fi datalogger and inverter you can find here too. Go to **settings** and click on the **device** tab. You will find your inverters there along with the serial number of your Wi-Fi datalogger and the serial number of your inverter.
@@ -37,8 +37,8 @@ Each id should correspond with the **plant_id** stored at witch your logger data
 > See for more details the [README.md](https://github.com/jbouwh/omnikdatalogger#plant-specific-settings-under-plant_id-in-appsyaml-or-plant_id-configini-configuration-options)
 
 # `omnikportal` client setup
-Add the [`client` key the section **plugins** and set its value to **omnikportal**](https://github.com/jbouwh/omnikdatalogger#localproxy-client-settings-under-localproxy-in-appsyaml-or-solarmanpv-configini-configuration-options).
+Add the [`client` key the section **plugins** and set its value to **omnikportal**](https://github.com/jbouwh/omnikdatalogger#localproxy-client-settings-under-omnikportal-in-appsyaml-or-omnikportal-in-configini-configuration-options).
 This section should have a key **plant_id_list** containing a list of the plants that are to be processed.
 # `solarmanpv` client setup
-Add the [`client` key the section **plugins** and set its value to **solarmanpv**](https://github.com/jbouwh/omnikdatalogger#localproxy-client-settings-under-localproxy-in-appsyaml-or-solarmanpv-configini-configuration-options).
+Add the [`client` key the section **plugins** and set its value to **solarmanpv**](https://github.com/jbouwh/omnikdatalogger#localproxy-client-settings-under-solarmanpv-in-appsyaml-or-solarmanpv-in-configini-configuration-options).
 This section should have a key **plant_id_list** containing a list of the plants that are to be processed.
