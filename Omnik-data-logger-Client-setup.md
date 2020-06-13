@@ -11,3 +11,9 @@ Follow this guide to setup the interception, forwarding to MQTT or TCP. Read thi
 ### Config `tcp_proxy` plugin
 ### Config `mqtt_proxy` plugin
 ### Config `hassapi` plugin
+
+# `tcpclient` client setup
+
+# `omnikportal` client setup
+
+# `solarmanpv` client setup
