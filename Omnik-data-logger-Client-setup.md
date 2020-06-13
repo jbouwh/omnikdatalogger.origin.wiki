@@ -25,8 +25,14 @@ Add a new section **mqtt_proxy** to your config and configure the required keys 
 > See for more details the [README.md](https://github.com/jbouwh/omnikdatalogger#mqtt_proxy-plugin-for-the-localproxy-client-under-mqtt_proxy-in-appsyaml-or-mqtt_proxy-configini-configuration-options)
 
 ### Config `hassapi` plugin
-
+The **hassapi** plugin requires the same interception setup as **mqtt_proxy**. It asumes MQTT is set up with Home Assistant and Omnik data logger is installed with AppDaemon. The Home Assitant API of AppDaemon (hassapi) exposes the datasensor that has been generated through the MQTT auto discovery. You only need to define the key **logger_entity** key at the section **hassapi**. The default value for this key is _binary_sensor.datalogger_. Check your Home Assistent entities to check if the entity is correct.
+ 
 # `tcpclient` client setup
+Like the **omnikportal** and **solarmanpv** client the **tcpclient** uses a timer for polling your inverter. Add the section `tcpclient` to your configuratuin 
+This section should have a key **plant_id_list** containing a list of the plants that are to be processed.
+
+Each id should correspond with the **plant_id** stored at witch your logger data is stored at omnik portal. To find the plant_id, login to the omnik portal and find the pid in the URL.
+> See for more details the [README.md](https://github.com/jbouwh/omnikdatalogger#plant-specific-settings-under-plant_id-in-appsyaml-or-plant_id-configini-configuration-options)
 
 # `omnikportal` client setup
 
