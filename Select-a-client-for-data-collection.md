@@ -58,3 +58,7 @@ Both `mqtt_proxy` and `hassapi` require a `omnikloggerproxy.py` script to be abl
 
 Since interception of the logger data requires Network Address Translation, `iptables` with root privileges will be needed on the host. When using Omnik data logger with Home Assistant os, this cannot run at the same host. When using `omnikloggerproxy.py` you can still forward the data to the internet servers of Omnik/Solarman but due to the rerouting challenge you might wat to set up a second instance of `omnikloggerproxy.py` to do the final forarding, This way you can still make use of https://www.omnikportal.com.
 For more information on interception an the [Omnik data logger architecture](https://jbsoft.nl/site/omnik-datalogger/omnik-datalogger-architecture/) you might want to visit the [website](https://jbsoft.nl/site/omnik-datalogger/). See also the links in the footer.
+
+***
+
+### [Continue configuring the `localproxy` client](Omnik-data-logger-Client-setup)
