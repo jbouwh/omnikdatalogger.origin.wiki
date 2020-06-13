@@ -32,14 +32,32 @@ sys_id = <YOUR SYSTEM ID>
 ```
 The `logger_sn` will be used to make the request to `inverter_address`. The `inverter_sn` will be checked against the serial number of the inverter.
 
+***
+
+### [Continue configuring the `tcpclient` client](Omnik-data-logger-Client-setup#tcpclient-client-setup)
+
+***
+
 ### `omnikportal` client
 To use the `omnikportal` client set this as `client` plugin in the section `[plugins]`
 This client only requires a username and password. This API is secure but is less accurate when it comes to reporting of the current power. Further this API only gives the general logging information, not the details.
+
+***
+
+### [Continue configuring the `omnikportal` client](Omnik-data-logger-Client-setup#omnikportal-client-setup)
+
+***
 
 ### `solarmanpv` client
 To use the `solarmanpv` client set this as `client` plugin in the section `[plugins]`
 Like the `omnikportal` client the `solarmanpv` client needs a username and password. An advantage to the omnikportal client might be the better quality of the returned current power and a better API stability. Disadvantage is that this API is not secure since the data is not encrypted and the password is send as MD5 hash, which is not secure. Additional you will need to configure the plant Id's that are accessible with your account. The API documentation is not available. No service was discovered to get the plant id. You can find the plant id easily by visiting https://www.omnikportal.com. After logging in the plant id is the number in your URL. E.g. in URL `https://www.omnikportal.com/Terminal/TerminalMain.aspx?pid=123` your plant id = `123`.
 In behaviour the `solarmanpv` client is much similar to the `omnikportal` client.
+
+***
+
+### [Continue configuring the `solarmanpv` client](Omnik-data-logger-Client-setup#solarmanpv-client-setup)
+
+***
 
 ## Processing pushed logging data
 When using the command line, you also must set an positive interval or else the client will stop after receiving and processing one data package. The interval time it self is not used. Using AppDaemon setting an interval time is not needed.
@@ -61,4 +79,4 @@ For more information on interception an the [Omnik data logger architecture](htt
 
 ***
 
-### [Continue configuring the `localproxy` client](Omnik-data-logger-Client-setup)
+### [Continue configuring the `localproxy` client](Omnik-data-logger-Client-setup#localproxy-client-setup)
