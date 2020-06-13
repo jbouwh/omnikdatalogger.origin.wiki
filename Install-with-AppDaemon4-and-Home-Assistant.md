@@ -48,4 +48,4 @@ It is still possible to configure `config.ini` or combine with yaml, but that is
 
 ***
 
-### Continue with [Select a client for data collection](/jbouwh/omnikdatalogger/wiki#select-a-client-for-data-collection)
+### Continue with [Select a client for data collection](/jbouwh/omnikdatalogger/wiki/Select-a-client-for-data-collection)
