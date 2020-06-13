@@ -15,7 +15,7 @@ Read about the different client catagories and choose the client that fits best.
 This client is triggered (pushed) when the inverter logs it's data to the Omnik cloud servers.
 ## Choose [TCPclient as client](Select-a-client-for-data-collection#tcpclient-client)
 This client polls the inverter directly at a fixed interval. Use this client if your inverter can support this.
-## Choose [Omnikportal or Solarman PV](./Omnikportal-or-Solarman-PV-client-plugin)
+## Choose [Omnikportal](Select-a-client-for-data-collection#omnikportal-client) or [Solarman PV](Select-a-client-for-data-collection#solarman-pv-client)
 These clients get the data indirectly from the cloud services using your Omnik portal username and password. 
 
 ***
