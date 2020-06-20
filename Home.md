@@ -1,6 +1,6 @@
 # Installation
 Choose one of the following method's:
-## [install using pip](Install-using-pip)
+## [Install using pip](Install-using-pip)
 > Choose this client if you want to run Omnik Datalogger as a stand-a-lone application.
 ## [Manual install using git or download (Windows/Linux)](Manual-install-using-git-or-download-(Windows-Linux))
 > Choose this client if you want to run Omnik Datalogger as a stand-a-lone application without pip.
