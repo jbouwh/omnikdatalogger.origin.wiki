@@ -11,12 +11,12 @@ To be able to listen to your inverters messages you should know that your invert
 Read [this page](https://jbsoft.nl/site/omnik-datalogger/logger-interception-using-omnik-datalogger/) to learn more about the interception of the inverters datalogging, forwarding to MQTT or TCP.
 > Omnik data logger `localproxy` plugin cannot directy proces your inverters data without Network Address Translation.
 ## Setup configuration for `localproxy`
-Add the [`client` key the section **plugins** and set its value to **localproxy**](https://github.com/jbouwh/omnikdatalogger#localproxy-client-settings-under-localproxy-in-appsyaml-or-localproxy-in-configini-configuration-options).
+Add the [`client` key the section **plugins** and set its value to **localproxy**](https://github.com/jbouwh/omnikdatalogger#localproxy-client-settings-in-the-section-clientlocalproxy-of-appsyaml-or-configini).
 This section should have a key **plant_id_list** containing a list of the plants that are to be processed.
 
 Each id should correspond with the **plant_id** stored at witch your logger data is stored at omnik portal. To find the plant_id, login to the omnik portal and find the **pid** in the URL, this is the `plant_id`. The serial number of your Wi-Fi datalogger and inverter you can find here too. Go to **settings** and click on the **device** tab. You will find your inverters there along with the serial number of your Wi-Fi datalogger and the serial number of your inverter.
 
-> See for more details the [README.md](https://github.com/jbouwh/omnikdatalogger#plant-specific-settings-under-plant_id-in-appsyaml-or-plant_id-configini-configuration-options)
+> See for more details the [README.md](https://github.com/jbouwh/omnikdatalogger#plant-specific-settings-in-the-section-plantplant_id-of-appsyaml-or-configini)
 ### Config `tcp_proxy` plugin
 This plugin listens to (forwarded) inverter traffic at TCP port 10004. The section **tcp_proxy** needs to be added to the configuration with the **listen_address** and **listen_port**. You can only listen if the public IP address is translated to you the internal IP of the host running Omnik data logger. If your host (linux) supports **iptables** have look at [this example script](https://github.com/jbouwh/omnikdatalogger/blob/master/scripts/proxy/iptables_setup_example.sh). If you can use **omnikloggerproxy.py** to forward the data to the internet, then consider to MQTT forwarding. Use the `mqtt_proxy` or `hassapi` plugin to process the data forwarde to MQTT. The Mosquitto MQTT server is a standard add-on for Home Assistant. Many NAS providers also have a MQTT server package in there stores.
 > See for more details the [README.md](https://github.com/jbouwh/omnikdatalogger#tcp_proxy-plugin-for-the-localproxy-client-under-tcp_proxy-in-appsyaml-or-tcp_proxy-configini-configuration-options)
