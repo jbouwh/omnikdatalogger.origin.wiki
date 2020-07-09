@@ -11,8 +11,8 @@ Choose one of the following method's:
 
 ***
 
-# [Connection to the P1 port of a Dutch Smart Meter Requirements compliant energy meter](DSMR-integration)
-> Enhance your solar logging with consumption data and use your net data (and gas usage) in over MQTT in Home Assistant or analyse through InfluxDB 
+# [DSMR integration](DSMR-integration)
+> Connection to the P1 port of a Dutch Smart Meter Requirements compliant energy meter and enhance your solar logging with consumption data and use your net data (and gas usage) in over MQTT in Home Assistant or analyse through InfluxDB 
 
 ***
 
