@@ -11,6 +11,11 @@ Choose one of the following method's:
 
 ***
 
+# [Connection to the P1 port of a Dutch Smart Meter Requirements compliant energy meter](DSMR-integration)
+> Enhance your solar logging with consumption data and use your net data (and gas usage) in over MQTT in Home Assistant or analyse through InfluxDB 
+
+***
+
 # [Select a _client_ for data collection](Select-a-client-for-data-collection)
 > Read about the different client catagories and choose the client that fits best.
 ## Choose [Local proxy client](Select-a-client-for-data-collection#localproxy-client)
