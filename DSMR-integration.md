@@ -43,4 +43,12 @@ plant_id=123
 
 To create a remote connectable P1 adapter you could use `ser2net`.
 
-TODO  
+[Ser2net](https://sourceforge.net/projects/ser2net/) is a simple program that extents your serial connection over tcp. I have used the Docker edition of `jsurf`, since this can be added easily to the existing Docker based Home Assistant Setup using [Portainer](https://community.home-assistant.io/t/home-assistant-community-add-on-portainer/68836).
+##### [jsurf/rpi-ser2net:buster](https://hub.docker.com/r/jsurf/rpi-ser2net)
+
+The 3.5 version of Ser2net allows an option for multiple connections. This makes it possible to monitor and debug using one adapter.
+The last line of my ser2net.conf file look like:
+```conf
+3333:raw:600:/dev/ttyUSB0:115200 NONE 1STOPBIT 8DATABITS -XONXOFF RTSCTS max-connections=3
+```
+If you run an older version of Ser2Net, then omit the max-connections parameter at the and, since this might result in a syntax error for Ser2Net versions before 3.5.
