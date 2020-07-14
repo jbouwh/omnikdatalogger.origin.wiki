@@ -48,7 +48,15 @@ To create a remote connectable P1 adapter you could use `ser2net`.
 
 The 3.5 version of Ser2net allows an option for multiple connections. This makes it possible to monitor and debug using one adapter.
 The last line of my ser2net.conf file look like:
-```conf
-3333:raw:600:/dev/ttyUSB0:115200 NONE 1STOPBIT 8DATABITS -XONXOFF RTSCTS max-connections=3
 ```
-If you run an older version of Ser2Net, then omit the max-connections parameter at the and, since this might result in a syntax error for Ser2Net versions before 3.5.
+3333:raw:600:/dev/ttyUSB0:115200 NONE 1STOPBIT 8DATABITS XONXOFF LOCAL -RTSCTS max-connections=3
+```
+This enables ser2net at port 3333. Note that you might need to change bitrate or parity (=NONE in config). This setup should work for DSMR 4.2 / 5 / 5B compliant meters. If you own and older model that supports DSMR 2.2 the following setup might work.
+
+```
+3333:raw:600:/dev/ttyUSB0:9600 EVEN 1STOPBIT 7DATABITS XONXOFF LOCAL -RTSCTS max-connections=3
+```
+
+This sets the baudrate at 9600 bps and enables even parity.
+
+If you run an older version of Ser2Net of if you only want a single connection, then omit the max-connections parameter at the and, since this might result in a syntax error for Ser2Net versions before 3.5.
