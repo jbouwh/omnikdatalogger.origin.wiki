@@ -29,7 +29,7 @@ plant_id=123
 ````
 ### Read out a remote connected adapter
 Using the tcp mode it is possible to readout a remote connected P1 adapter.
-The default dsmr mode is `device`, you need to change that to 'tcp` and further you can configure host (default=`localhost`) and port (default=`3333`).
+The default dsmr mode is `device`, you need to change that to `tcp` and further you can configure the `host` key (default=`localhost`) and `port` key (default=`3333`).
 ```ini
 [term]
 terminals=term1
