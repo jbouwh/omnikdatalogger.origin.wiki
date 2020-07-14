@@ -62,7 +62,13 @@ This sets the baudrate at 9600 bps and enables even parity.
 If you run an older version of Ser2Net of if you only want a single connection, then omit the max-connections parameter at the and, since this might result in a syntax error for Ser2Net versions before 3.5.
 
 ### Gasmeter data
-The gasmeter data (if available) will be processed by default. To disable set the `gas_meter` key at the terminal section to `false`. 
-
-## Combining your Omnik solar and DSMR data
-When you DSMR adapter is setup correctly, this will  
+The gasmeter data (if available) will be processed by default. To disable set the `gas_meter` key at the terminal section to `false`.
+## DSMR data published
+When you DSMR adapter is setup correctly, this will publish additional data for electricity and gas meter to MQTT and/or InfluxDB plugins. You can customize the data beging published by editing the `data_field.json` but are strongly advised to make a copy and configure the new path using the `persistant_cache_file` key in the the dafault section. [Renaming the fields (MQTT only) can be done by in the configuration](/jbouwh/omnikdatalogger#renaming-entities-keys-are-like-fieldname_name). The gas meter data will be published as a separate device in MQTT.
+## Combining your Omnik solar and DSMR data and publishing to pvoutput.org
+Omnik data logger will check for the latest DSMR data when a solar update is processed. The last 9 DSMR measurements will be kept in memory to be able to find the best fitting match with the solar data. The DSMR data contains netto consumption data. You solar system gives the bruto generation data. The energy that is used directly is calculated and added to the energy delivered to the net to calculate the total consumption.
+The pvoutput plugin will publish the bruto power consumption and bruto energy consumption.
+The total consumption calculated is the cumulative net consumption (all tariffs) and direct consumption.
+It is possible to calibrate the total cumulative consumption to start at the installation date of your smart meter.
+Configure the `total_energy_offset` key to set the total_energy generated during install. The value (float) of this key will be substracted from the the `total_energy` value read form your Omnik system.
+Finally the calculated data will also be published to MQTT and InfluxDB (in MQTT auto discovery as a separate device) if you have configured these output plugins.
