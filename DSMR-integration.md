@@ -60,3 +60,9 @@ This enables ser2net at port 3333. Note that you might need to change bitrate or
 This sets the baudrate at 9600 bps and enables even parity.
 
 If you run an older version of Ser2Net of if you only want a single connection, then omit the max-connections parameter at the and, since this might result in a syntax error for Ser2Net versions before 3.5.
+
+### Gasmeter data
+The gasmeter data (if available) will be processed by default. To disable set the `gas_meter` key at the terminal section to `false`. 
+
+## Combining your Omnik solar and DSMR data
+When you DSMR adapter is setup correctly, this will  
