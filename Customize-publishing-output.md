@@ -28,4 +28,4 @@ The `tag` property is set as a dict containing the tags to be set using InfluxDB
 ### `filter`
 The `filter` property is be used to append the MQTT value template send through the MQTT configuration topic. This is useful for multiplication and rounding of values send over MQTT to Home Assistant.
 ### `asset`
-This is the asset_class the field belongs to. The corresponding attributes are read from config.
+This is the asset_class the field belongs to. The corresponding attributes are read from config. See the section [Device attribute settings](/jbouwh/omnikdatalogger#device-attribute-settings-and-relation-with-data_fieldsjson) in the README.md for more information.
