@@ -47,3 +47,8 @@ Choose one of the following method's:
 Follow the link to find out how to configure this.
 ## [Configure influxdb output plugin](./Configure-influxdb-output-plugin)
 > This output plugin enables direct logging to and InfluxDB database. If you are integrating Omnik data logger with Home Assistant you can also use the [InfluxDB integration of Home Assistent](https://www.home-assistant.io/integrations/influxdb/) as an alternative.
+
+***
+
+# [Customize publishing output](./Customize-publishing-output)
+> This information helps you to customize the output published through MQTT and InfluxDB output plugins.
