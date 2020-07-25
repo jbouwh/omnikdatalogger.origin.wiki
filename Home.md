@@ -2,6 +2,8 @@
 Choose one of the following method's:
 ## [Install using pip](Install-using-pip)
 > Choose this client if you want to run Omnik Datalogger as a stand-a-lone application.
+## [Install using docker](Install-using-docker)
+> Choose this client if you want to run Omnik Datalogger as a docker application.
 ## [Manual install using git or download (Windows/Linux)](Manual-install-using-git-or-download-(Windows-Linux))
 > Choose this client if you want to run Omnik Datalogger as a stand-a-lone application without pip.
 ## [Install with AppDaemon4 and Home Assistant](Install-with-AppDaemon4-and-Home-Assistant)
