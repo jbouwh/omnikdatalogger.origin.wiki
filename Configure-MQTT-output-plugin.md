@@ -30,6 +30,6 @@ The `field_name` is the name that is also used in the `data_fields.json` config 
 
 State and attributes (including device attributes) will be published at asset class level `{prefix}/{class}/{devicename}[_{plant_id}]/` with sub topics `~/state` and `~/attr`. Config will be published with topic `~/{field_name}/config`.
 
-
+The display names of the topics default to the `name` tag in the `data_fields.json` config file but [can also have an override using the config file](/jbouwh/omnikdatalogger#renaming-entities-keys-are-like-fieldname_name).
 
 
