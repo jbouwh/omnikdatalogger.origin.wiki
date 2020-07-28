@@ -95,7 +95,7 @@ Your minimal `config.ini` could look like:
 #city=Amsterdam
 #interval=360
 
-[omnikportal]
+[client.omnikportal]
 
 username = your_username
 password = your_password
