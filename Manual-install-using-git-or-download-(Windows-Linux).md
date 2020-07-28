@@ -81,12 +81,12 @@ $ systemd status omnikdatalogger
 ## General configuration
 Omnik data logger needs the minimal configuration te be able to work:
 - Configure the `city` key in the `[default]` section. This value defaults to 'Amsterdam' (GMT+1), change this to a [city recognized by the Phython Astral module](https://astral.readthedocs.io/en/latest/#cities). This setting influences client types use polling to fetch data. Omnik datalogger will disable polling when the sun is down to avoid unnecessary 
-- Configure the `interval` key in the `[default]` section. Without this an interval the application wil only run for one iteration.
+- Configure the `interval` key in the `[default]` section. Without this an interval the application will only run for one iteration.
 - Configure the `client` key in the `[plugins]` section. Valid clients are valid clients are `localproxy`, `omnikportal`, `solarmanpv` and `tcpclient`
 - Configure the client specific settings in the corresponding section.
 
 If you are a beginner and you have an Omnikportal account, then you are advised to start testing using the `omnikportal` client.
-This client only needs `username` and `password` to be setup in the section `[omnikportal]`
+This client only needs `username` and `password` to be setup in the section `[client.omnikportal]`
 
 Your minimal `config.ini` could look like:
 
