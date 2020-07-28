@@ -20,6 +20,7 @@ Use pip to install the comply to the requirements using:
 - `pip3 install configparser requests cachetools pytz paho-mqtt` (Windows)
 - `sudo pip3 install configparser requests cachetools pytz paho-mqtt` (Linux)
 Pip is included with Python3 for Windows. On linux you can add pip support using the command `sudo apt-get install python3-pip`.
+> If you sucessfully installed `pip3`, [consider using pip3 to install omnikdatalogger or omnikdataloggerproxy](./Install-using-pip)
 
 ## Install using git
 Make sure to install git at your host. Using Linux use your packet manager to install git. On Debian based systems (such as Raspbian and Ubuntu) and can use `sudo apt-get install git`. On windows install [git for windows](https://gitforwindows.org/).
