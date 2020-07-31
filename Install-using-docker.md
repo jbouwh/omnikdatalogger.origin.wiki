@@ -18,8 +18,10 @@ Use --device option to give direct access to a DSMR compliant USB monitoring cab
 
 Run image in the background using the following command:
 ```
-docker run -d -v /home/pi/.omnik/config.ini:/config.ini -p 10004:10004 --restart unless-stopped --device /dev/ttyUSB0 --name omnikdatalogger jbouwh/omnikdatalogger:latest
+docker run -d -v /home/pi/.omnik/config.yaml:/config.yaml -p 10004:10004 --restart unless-stopped --device /dev/ttyUSB0 --name omnikdatalogger jbouwh/omnikdatalogger:latest
 ```
+
+> The use of a config.ini is decrepated, but  you can still use config.ini to setup the container. 
 
 ## Omnik data logger proxy
 omnikdataloggerproxy can also be installed using Docker. All needed files are in the repository at:
