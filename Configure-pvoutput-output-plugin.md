@@ -1,4 +1,6 @@
-The pvoutput output plugin is configured using the section `[output.pvoutput]`. For more information [see also the information in README.md](/jbouwh/omnikdatalogger#pvoutput-plugin-settings-in-the-section-outputpvoutput-of-appsyaml-or-configini).
+The pvoutput output plugin is configured using the section `output.pvoutput:`. For more information [see also the information in README.md](/jbouwh/omnikdatalogger#pvoutput-plugin-settings-in-the-section-outputpvoutput-of-appsyaml-or-configini).
+
+To enable the plugin, additional you need to [configure the `output` key at the section `plugins:`](/jbouwh/omnikdatalogger#plugin-settings-in-the-section-plugins-of-appsyaml-or-configini). 
 
 ### Preparing pvoutput API key
 Create your pvoutput account at (https://pvoutput.org/register.jsp).
