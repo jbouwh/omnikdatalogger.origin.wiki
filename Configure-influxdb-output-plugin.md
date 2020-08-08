@@ -24,7 +24,7 @@ For the available fields in the data set, the tags used, measurement and name ca
         "filter": "",
         "asset": "omnik"
     },
-    "...":{...} ...
+    "...":{}
 }
 ```
 
