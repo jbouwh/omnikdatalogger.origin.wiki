@@ -1,7 +1,7 @@
 Omnik data logger now supports connection a energy meter conform the Dutch Smart Meter Requirements. The python library of Niger Dokter is used to parse the telegrams received over the P1 connector of the Smart Meter.
 
 ## Connecting you Smart Meter
-To be able to read out the P1 port you need a suitable serial adapter [like this one at the store of SOS-solutions](https://www.sossolutions.nl/slimme-meter-kabel) or if you have some patience you can get one at AliExpres, [like this article](https://nl.aliexpress.com/item/33025118684.html) I ordered my self.  
+To be able to read out the P1 port you need a suitable serial adapter [like this one at the store of SOS-solutions](https://www.sossolutions.nl/slimme-meter-kabel) or if you have some patience you can get one at AliExpress, [like this article](https://nl.aliexpress.com/item/33025118684.html) I ordered my self.  
 
 This adapter type connects easy to a raspberry pi. On Linux usually this adapter can be opened as /dev/ttyUSB0, on Windows you will need te know the COM-port that has been assigned.
 
