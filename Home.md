@@ -13,12 +13,12 @@ and calculates energy consumption against the solar data for the integration on 
 
 ## How can I use Omnik Data Logger
 You can find severals apps for reading out Omnik solar inverters directly. But many inverters are older and cannot be read out directly in an easy way. If your solar system was connected to (https://www.omnikportal.com) then you can now integrate easy with Home Assistant and pvoutput.org.
-Since the omnikportal is having outages many times, an alternative would be welcome. There is an alternative portal at [SolarMAN](https://www.solarmanpv.com/portal) where you can login with your existing account and all of your data is being preserved.
-But as you could read in the introduction you can now also intercept the data traffic of your Omnik Wi-Fi module and optional still forward. 
+Since the omnikportal is down now, you can still access an alternative portal at [SolarMAN](https://www.solarmanpv.com/portal) where you can login with your existing account and all of your data is being preserved. This service is announced to be free till the end of 2021.
+But as the introduction already indicated, you can also intercept now  the data traffic of your Omnik Wi-Fi module (and optional still forward the logging for the Solarmanpv portal). 
 The code has a pluggable client module and two new modules (`localproxy` and `tcpclient`) have been developed.
-The existing client modules `solarmanpv` and `omnikportal` now have been expanded with two new modules (`localproxy` and `tcpclient`).
+The client modules `solarmanpv` now has been expanded with two new modules (`localproxy` and `tcpclient`).
 Make sure to update your configuration and configure the `client` key at the `[plugins]` section. The new module `localproxy` supports local captured logging. Access is not required, but you need accces to your router to add a static route to reroute the loggers traffic.
-This module disables logging to omnikportal or solarmanpv and captures the data in your local network by simulating the backend.
+This module disables logging to `solarmanpv` and captures the data in your local network by simulating the backend.
 
 Check my [script `omnikloggerproxy.py` and documentation](/jbouwh/omnikdatalogger/tree/master/scripts/proxy) for the interception of the inverter messages.
 This script makes it possible to intercept and forward at the same time. This meas you can still make use of the classic Omnik portal or Solarman PV portal.
@@ -57,8 +57,8 @@ Choose one of the following method's:
 > This client is triggered (pushed) when the inverter logs it's data to the Omnik cloud servers.
 ## Choose [TCPclient as client](Select-a-client-for-data-collection#tcpclient-client)
 > This client polls the inverter directly at a fixed interval. Use this client if your inverter can support this.
-## Choose [Omnikportal](Select-a-client-for-data-collection#omnikportal-client) or [Solarman PV](Select-a-client-for-data-collection#solarmanpv-client)
-> These clients get the data indirectly from the cloud services using your Omnik portal username and password. 
+## Choose [Solarman PV](Select-a-client-for-data-collection#solarmanpv-client)
+> These clients get the data indirectly from the cloud services using your Solarman portal using your Omnik username and password. 
 
 ***
 
@@ -67,8 +67,6 @@ Choose one of the following method's:
 > Explained is to inverter traffic can be intercepted to be processed as a trigger.
 ## Configure the [`TCPclient` client](Omnik-data-logger-Client-setup#Configure-the-TCPclient-client)
 > Explained is how to setup direct polling (if your inverter supports it)
-## Configure the [`Omnikportal` client](Omnik-data-logger-Client-setup#Configure-the-Omnikportal-client)
-> Explained is how to setup polling the using omnikportal API
 ## Configure the [`SolarmanPV` client](Omnik-data-logger-Client-setup#Configure-the-SolarmanPV-client)
 > Explained is how to setup polling the using SolarmanPV API
 
