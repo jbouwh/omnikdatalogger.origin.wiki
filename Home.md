@@ -1,7 +1,7 @@
 ## Introduction
 The original version of this is a Python3 based PV data logger with plugin support, is specifically build for the by Pascal Prins Omniksol-5k-TL2 but have been tested with a
-first generation inverter (Omniksol-3K-TL) as well. This datalogger can use data collected at the [omnikportal](https://www.omnikportal.com/) or at [solarmanpv](https://www.solarmanpv.com/portal)
-to fetch data pushed by the inverter I have adapted this project and tried it in combination with my Omniksol-3k-TL. This model datalogger cannot be accessed directly for data collection, so I started using the portal api.
+first generation inverter (Omniksol-3K-TL) as well. This datalogger can use data collected at the Solarman infrastructure, also available at [solarmanpv](https://www.solarmanpv.com/portal).
+To fetch data pushed by the inverter I have adapted this project and tried it in combination with my Omniksol-3k-TL. This model datalogger cannot be accessed directly for data collection, so I started using the portal api.
 Support has been added for MQTT and the integration with Home Assistent using the AppDaemon addon.
 Now the new version it also makes possible to process intercepted logger messages and integrate the processing with Home Assistant (`localproxy` client). Polling the inverter directly is also possible
 using the tcpclient, thanks to Han Lubach this method is working now as expected.
