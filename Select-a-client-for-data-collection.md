@@ -1,6 +1,6 @@
-You need to tell Omnik data logger how to process your inverters logging so. Omnik data logger supports multiple methods to collect data.  What client you can use depends on the inverter type and the possiblities you have in interception the logger traffic. Older inverters (First generation) not be accessed directly, some newer inverters have a direct interface at port 8899 than can be used. If you registered your inverter at https://www.omnikportal.com, you can also grab your data via the omnikportal or SolarmanPV API.
+You need to tell Omnik data logger how to process your inverters logging so. Omnik data logger supports multiple methods to collect data.  What client you can use depends on the inverter type and the possiblities you have in interception the logger traffic. Older inverters (First generation) not be accessed directly, some newer inverters have a direct interface at port 8899 than can be used. If you registered your inverter at https://www.omnikportal.com, you can also grab your data via the omnikportal or SolarmanPV API. Today the site https://www.omnikportal.com has been shutdown, but you can still access the data at https://www.solarmanpv.com/portal.
 
-There are two client catagories:
+There are two client categories:
 - The client is **polling** for data. Polling clients are `solarmanpv` and `tcpclient`
 - The client is **pushed** by intercepted logger messages. The `localproxy` belongs to this catagory.
 
