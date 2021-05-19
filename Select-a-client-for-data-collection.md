@@ -1,13 +1,16 @@
-You need to tell Omnik data logger how to process your inverters logging so. Omnik data logger supports multiple methods to collect data.  What client you can use depends on the inverter type and the possiblities you have in interception the logger traffic. Older inverters (First generation) not be accessed directly, some newer inverters have a direct interface at port 8899 than can be used. If you registered your inverter at https://www.omnikportal.com, you can also grab your data via the omnikportal or SolarmanPV API. Today the site https://www.omnikportal.com has been shutdown, but you can still access the data at https://www.solarmanpv.com/portal.
+You need to tell Omnik data logger how to process your inverters logging so. Omnik data logger supports multiple methods to collect data.  What client you can use depends on the inverter type and the possiblities you have in interception the logger traffic. Older inverters (First generation) not be accessed directly, some newer inverters have a direct interface at port 8899 than can be used. If you registered your inverter at https://www.omnikportal.com in the past, you can grab your actual data via the SolarmanPV API. Today the site https://www.omnikportal.com has been shutdown, but you can still access the data at https://www.solarmanpv.com/portal.
 
-There are two client categories:
+If your inverter supports polling at port 8899 using `tcpclient` is the easiest setup without the need of any cloud services. If this option is not available for you can fallback using the `solarmanpv` client to access Solarman API. This option may be unsure in the future.
+Since every Omnik inverter also submits updates to `176.58.117.69` (this is fixed behaviour) we could [intercept this trafic](https://jbsoft.nl/site/omnik-datalogger/logger-interception-using-omnik-datalogger/) and listen to the updates using the `localproxy` client.
+
+So there are two client categories:
 - The client is **polling** for data. Polling clients are `solarmanpv` and `tcpclient`
-- The client is **pushed** by intercepted logger messages. The `localproxy` belongs to this catagory.
+- The updates are **pushed** by the inverter and intercepted using the `localproxy` client belongs to this category. You could make use of `omnikdataloggerproxy` to intercept as well.
 
 ## Polling clients
 If you have an Omnikportal account, you can use the `solarmanpv` client. Set up requires a username and password. The `interval` key in the `default` section has to set. The Omnik portal credentials are probably set during the installation of your inverter when registering your datalogger. If you forgot your password, you can try to reset it at the solarmanpv portal. Be aware that your password is stored in plain text on the Omnik servers. So the device is to always use a random password.
 
-The `tcpclient` is also polled at a regular interval, but is trying to access your inverter directly. Not all inverter logger modules are compatibel with this client. If your datalogger supports direct access this means you can decide your self how often your inverter data is polled. You will get detailed information and still will be able to use omnikportal as well. So this client is preferred if this works for you.
+The `tcpclient` is also polled at a regular interval, but is trying to access your inverter directly. Not all inverter logger modules are compatible with this client. If your datalogger supports direct access this means you can decide your self how often your inverter data is polled. You will get detailed information and still will be able to use omnikportal as well. So this client is preferred if this works for you.
 
 ### `tcpclient` client
 To use the `tcpclient` client set this as `client` plugin in the section `[plugins]`
