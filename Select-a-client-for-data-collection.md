@@ -5,7 +5,7 @@ Since every Omnik inverter also submits updates to `176.58.117.69` (this is fixe
 
 So there are two client categories:
 - The client is **polling** for data. Polling clients are `solarmanpv` and `tcpclient`
-- The updates are **pushed** by the inverter and intercepted using the `localproxy` client belongs to this category. You could make use of `omnikdataloggerproxy` to intercept as well.
+- The updates are **pushed** by the inverter and intercepted using the `localproxy` client belongs to this category. You could make use of [`omnikdataloggerproxy`](https://github.com/jbouwh/omnikdatalogger/tree/master/scripts/proxy) to intercept as well.
 
 ## Polling clients
 If you have an Omnikportal account, you can use the `solarmanpv` client. Set up requires a username and password. The `interval` key in the `default` section has to set. The Omnik portal credentials are probably set during the installation of your inverter when registering your datalogger. If you forgot your password, you can try to reset it at the solarmanpv portal. Be aware that your password is stored in plain text on the Omnik servers. So the device is to always use a random password.
